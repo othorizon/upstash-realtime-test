@@ -14,10 +14,10 @@ importers:
     dependencies:
       '@upstash/realtime':
         specifier: ^1.0.0
-        version: 1.0.0(@upstash/redis@1.36.0)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)(zod@4.3.5)
+        version: 1.0.0(@upstash/redis@1.36.1)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)(zod@4.3.5)
       '@upstash/redis':
-        specifier: ^1.36.0
-        version: 1.36.0
+        specifier: ^1.36.1
+        version: 1.36.1
       next:
         specifier: 15.5.7
         version: 15.5.7(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
@@ -550,8 +550,8 @@ packages:
       react-dom:
         optional: true
 
-  '@upstash/redis@1.36.0':
-    resolution: {integrity: sha512-9zN2UV9QJGPnXfWU3yZBLVQaqqENDh7g+Y4J2vJuSxBCi9FQ0aUOtaXlzuFhnsiZvCqM+eS27ic+tgmkWUsfOg==}
+  '@upstash/redis@1.36.1':
+    resolution: {integrity: sha512-N6SjDcgXdOcTAF+7uNoY69o7hCspe9BcA7YjQdxVu5d25avljTwyLaHBW3krWjrP0FfocgMk94qyVtQbeDp39A==}
 
   acorn-jsx@5.3.2:
     resolution: {integrity: sha512-rq9s+JNhf0IChjtDXxllJ7g41oZk5SlXtp0LHwyA5cejwn7vKmKp4pPri6YEePv2PU65sAsegbXtIinmDFDXgQ==}
@@ -2196,15 +2196,15 @@ snapshots:
   '@unrs/resolver-binding-win32-x64-msvc@1.11.1':
     optional: true
 
-  '@upstash/realtime@1.0.0(@upstash/redis@1.36.0)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)(zod@4.3.5)':
+  '@upstash/realtime@1.0.0(@upstash/redis@1.36.1)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)(zod@4.3.5)':
     dependencies:
-      '@upstash/redis': 1.36.0
+      '@upstash/redis': 1.36.1
       zod: 4.3.5
     optionalDependencies:
       react: 19.0.0
       react-dom: 19.0.0(react@19.0.0)
 
-  '@upstash/redis@1.36.0':
+  '@upstash/redis@1.36.1':
     dependencies:
       uncrypto: 0.1.3
 
